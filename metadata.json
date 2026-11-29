@@ -1,0 +1,6 @@
+{
+  "name": "Leo — Interactive 3D Boy",
+  "description": "An interactive procedural Three.js 3D character showcase featuring an articulated boy with outfits, headwear, poses, and an outdoor courtyard scene.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
